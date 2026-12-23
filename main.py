@@ -6,6 +6,7 @@ ENTRY = "Archaeological — buffering a photo since the Bronze Age ended."
 
 def validate(text):
     text = text.strip()
+    assert text
     assert "\n" not in text
     assert 1 <= len(text) <= 180
     return text
